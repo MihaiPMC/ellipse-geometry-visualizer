@@ -1,16 +1,16 @@
-# Proiect de Vizualizare Geometrică
+# Vizualizare geometrică 3D
 
-Acest proiect Python vizualizează un fenomen geometric: un cerc care se deplasează pe axa mare a unei elipse, iar în interiorul cercului sunt trasate două raze (OP și OQ) care formează un unghi constant între ele.
+O animație 3D în Python și Matplotlib. Două raze se rotesc pe un cerc păstrând un unghi constant. Proiecțiile punctelor pe o elipsă determină un segment mobil care lasă o urmă colorată în spațiu.
 
-## Caracteristici
+## Previzualizare
 
-- Vizualizare interactivă a elipsei și a cercului în mișcare
-- Două raze în interiorul cercului care mențin un unghi constant între ele
-- Controale pentru ajustarea parametrilor:
-  - Semi-axa mare a elipsei (a)
-  - Semi-axa mică a elipsei (b)
-  - Raza cercului (r)
-  - Unghiul constant între raze (θ)
+![Cadru din animația 3D cu elipsa, cercul și razele OP și OQ](docs/angle-visualization-preview.jpg)
+
+[Animația completă](docs/angle-visualization.mp4) · [Raport](docs/geometry-report.pdf)
+
+## Parametri
+
+În [script](main.py) poți modifica semiaxele elipsei, unghiul dintre raze și înălțimea punctului H.
 
 ## Instalare
 
@@ -23,3 +23,9 @@ Acest proiect Python vizualizează un fenomen geometric: un cerc care se deplase
 ## Utilizare
 
 Rulează scriptul principal:
+
+```sh
+python3 main.py
+```
+
+Scriptul salvează animația în directorul curent înainte să deschidă fereastra Matplotlib.
