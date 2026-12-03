@@ -23,3 +23,10 @@ Acest proiect Python vizualizează un fenomen geometric: un cerc care se deplase
 ## Utilizare
 
 Rulează scriptul principal:
+
+```sh
+python3 main.py
+```
+
+- [Raport](docs/geometry-report.pdf)
+- [Demonstrație video](docs/angle-visualization.mp4)
